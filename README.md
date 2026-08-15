@@ -342,16 +342,18 @@ A fully normalized MySQL 8.0 relational database (18 tables, 3NF) modeling the c
   <tr>
     <td width="50%" valign="top">
 
-### 📡 Real-Time File Integrity Monitoring (FIM)
+### 📡 Real-Time File Integrity Monitoring & Alert System (FIM)
 > *Know the moment a file changes — before damage is done*
 
-SHA-256 based file monitoring system that detects file additions, deletions, and modifications every 10 seconds, with GUI alerts and email notifications for SOC-level incident response.
+A Python-based File Integrity Monitoring system with a Tkinter GUI that builds a SHA-256 hash baseline for any selected directory and re-scans it every 10 seconds to catch additions, modifications, and deletions the moment they happen — a core control used in SOC environments, threat detection, and incident response workflows. Detected changes trigger both in-app GUI alerts and SMTP email notifications, with every event written to a persistent `alerts.log`. Multi-threaded execution keeps monitoring responsive while the UI stays interactive, baselines are stored as JSON, and credentials are kept out of source control entirely via `python-dotenv` and `.gitignore`-excluded runtime data.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-GUI-blue?style=flat-square)
-![smtplib](https://img.shields.io/badge/smtplib-Email_Alerts-EA4335?style=flat-square)
 ![Hashlib](https://img.shields.io/badge/Hashlib-SHA256-6A0DAD?style=flat-square)
+![smtplib](https://img.shields.io/badge/smtplib-Email_Alerts-EA4335?style=flat-square)
 ![JSON](https://img.shields.io/badge/JSON-Baseline-grey?style=flat-square)
+![python-dotenv](https://img.shields.io/badge/python--dotenv-Secure_Config-2F4F4F?style=flat-square)
+![Multithreading](https://img.shields.io/badge/Multithreading-333333?style=flat-square)
 
 [![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/Real-Time-File-Integrity-Monitoring)
 

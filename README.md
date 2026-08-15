@@ -196,7 +196,7 @@ A self-hosted, local-first EDR system that detects ransomware through behavioral
 ### 🌐 Network Monitoring & Traffic Analytics Dashboard
 > *See your network like a NOC engineer — in real time*
 
-Dark-themed interactive dashboard with real-time network traffic visualization, bandwidth stats, system alerts panel, and connected devices overview. Built with Chart.js for dynamic rendering.
+A dark-themed, single-page network operations dashboard that turns raw traffic figures into an at-a-glance NOC view. Chart.js-powered visualizations render live bandwidth trends and traffic patterns, while dedicated panels surface a connected-devices overview, a live system alerts feed, and key network health stats side by side, all on one screen. Built entirely with HTML, CSS, and JavaScript with no backend dependency, the layout is fully responsive and structured so it can be wired to a real data feed, giving analysts a fast, glanceable read on network activity without digging through raw logs.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -416,13 +416,13 @@ A gamified analytics platform to monitor and reduce campus energy consumption an
 
 <br/>
 
-![Total Contributions](https://img.shields.io/badge/Total%20Contributions%20(Last%20Year)-1%2C612-7b2d8b?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![Total Contributions](https://img.shields.io/badge/Total%20Contributions%20(Last%20Year)-1%2C523-7b2d8b?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
 ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-19%20Days-7b2d8b?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
 ![Since](https://img.shields.io/badge/Active%20Since-Jun%202025-c9d1d9?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
 
 <br/>
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=garimaupadhyayy&bg_color=0d1117&color=7b2d8b&line=7b2d8b&point=ffffff&hide_border=true&custom_title=Contribution%20Graph%20%E2%80%94%201%2C612%20contributions%20in%20the%20last%20year)
+![](https://github-readme-activity-graph.vercel.app/graph?username=garimaupadhyayy&bg_color=0d1117&color=7b2d8b&line=7b2d8b&point=ffffff&hide_border=true&custom_title=Contribution%20Graph%20%E2%80%94%201%2C523%20contributions%20in%20the%20last%20year)
 
 <br/>
 

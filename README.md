@@ -128,7 +128,7 @@ I'm a **final year B.Tech Computer Science** undergraduate specialising in **Cyb
 
 ## 🔐 Projects
 
-> **Thirteen builds. Each one solves a real security or systems problem.**
+> **Fourteen builds. Each one solves a real security or systems problem.**
 
 <table>
   <tr>
@@ -172,18 +172,23 @@ A full-stack, self-hosted SIEM: ingests SSH auth, web access, and firewall logs 
   <tr>
     <td width="50%" valign="top">
 
-### 📡 Real-Time File Integrity Monitoring (FIM)
-> *Know the moment a file changes — before damage is done*
+### 🧬 RansomGuard — Behavioral Ransomware Detection, Containment & Automated Recovery Platform
+> *Detects, contains, and recovers from ransomware — automatically, in real time*
 
-SHA-256 based file monitoring system that detects file additions, deletions, and modifications every 10 seconds, with GUI alerts and email notifications for SOC-level incident response.
+A self-hosted, local-first EDR system that detects ransomware through behavioral analysis rather than signature matching. It watches file-system and process activity in real time, scores that behavior against a weighted detection engine (entropy analysis, canary files, hash reputation, YARA rules), maps confirmed threats to MITRE ATT&CK techniques, and automatically contains the responsible process, quarantines its executable, and restores affected files from backup — all visible live on a SOC-style dashboard. Ships with a Simulation Mode safety switch so detection logic can be validated without ever killing a real process.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-GUI-blue?style=flat-square)
-![smtplib](https://img.shields.io/badge/smtplib-Email_Alerts-EA4335?style=flat-square)
-![Hashlib](https://img.shields.io/badge/Hashlib-SHA256-6A0DAD?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-Baseline-grey?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-Mapped-4B0082?style=flat-square)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-Pattern_Rules-8B0000?style=flat-square)
 
-[![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/Real-Time-File-Integrity-Monitoring)
+[![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/RansomGuard-Behavioral-Ransomware-Detection-And-Response-System)
 
 </td>
     <td width="50%" valign="top">
@@ -335,7 +340,23 @@ A fully normalized MySQL 8.0 relational database (18 tables, 3NF) modeling the c
 </td>
   </tr>
   <tr>
-    <td width="100%" colspan="2" valign="top">
+    <td width="50%" valign="top">
+
+### 📡 Real-Time File Integrity Monitoring (FIM)
+> *Know the moment a file changes — before damage is done*
+
+SHA-256 based file monitoring system that detects file additions, deletions, and modifications every 10 seconds, with GUI alerts and email notifications for SOC-level incident response.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-blue?style=flat-square)
+![smtplib](https://img.shields.io/badge/smtplib-Email_Alerts-EA4335?style=flat-square)
+![Hashlib](https://img.shields.io/badge/Hashlib-SHA256-6A0DAD?style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-Baseline-grey?style=flat-square)
+
+[![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/Real-Time-File-Integrity-Monitoring)
+
+</td>
+    <td width="50%" valign="top">
 
 ### ⚡ Wattwise — AI-Powered Campus Energy & Carbon Analytics Platform
 > *Turning raw electricity data into a 15% cut in campus energy use*

@@ -128,7 +128,7 @@ I'm a **final year B.Tech Computer Science** undergraduate specialising in **Cyb
 
 ## 🔐 Projects
 
-> **Fourteen builds. Each one solves a real security or systems problem.**
+> **Fifteen builds. Each one solves a real security or systems problem.**
 
 <table>
   <tr>
@@ -371,6 +371,32 @@ A gamified analytics platform to monitor and reduce campus energy consumption an
 
 [![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-c026d3?style=for-the-badge)](https://app--wattwise-80aee5e5.base44.app/login?from_url=https%3A%2F%2Fapp--wattwise-80aee5e5.base44.app%2F)
 [![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/Wattwise-AI-Powered-Campus-Energy-Carbon-Analytics-Platform)
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 💰 RiskWeave — Enterprise AI-Native Financial Risk Manager
+> *Fraud detection reimagined as a financial optimization problem — Razorpay AI Buildathon 2026*
+
+RiskWeave moves beyond binary allow/block fraud systems by treating every transaction as a cost-optimization problem. It encodes transactions into a 10-Dimensional Behavioral DNA vector (velocity bursts, entity reuse, graph-degree proxies, refund coupling) so it can spot zero-day attack "shapes" even from brand-new synthetic identities. An XGBoost model scores fraud probability, then an Expected Cost Matrix weighs the dollar loss of five interventions (ALLOW, MONITOR, STEP_UP, REVIEW, HOLD) — factoring in margin, MFA cost, and false-positive "insult" cost — to pick the cheapest real-world action. Abuse rings are detected natively in MySQL 8.0 via recursive graph CTEs (no Neo4j needed), and Google Gemini 2.5 turns the math into a plain-English analyst report.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-Predictor-EB0028?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini_2.5-Advisory_Agent-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_14-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Graph_CTEs-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-Velocity_Windows-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-Radar_Viz-8B5CF6?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-c026d3?style=for-the-badge)](https://riskweave.vercel.app)
+[![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/RiskWeave-AI-Native-Financial-Risk-Manager)
+
+</td>
+    <td width="50%" valign="top">
 
 </td>
   </tr>

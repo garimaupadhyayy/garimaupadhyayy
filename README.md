@@ -423,13 +423,16 @@ RiskWeave moves beyond binary allow/block fraud systems by treating every transa
 ## 🏆 Certifications
 
 ```
-✓  Google Cybersecurity Professional Certificate       [Google]
-✓  Google Project Management Professional Certificate  [Google]
-✓  Google Cloud Computing Foundations                  [Google Cloud]
-✓  Certified Ethical Hacker (CEH)                     [EC-Council]
-✓  Certified Network Defender (CND)                   [EC-Council]
-✓  EC-Council Certified Security Specialist (ECSS)    [EC-Council]
-✓  Certified Secure Computer User v3 (CSCU)           [EC-Council]
+✓ ServiceNow Certified Implementation Specialist –
+  Data Foundations (CMDB and CSDM)                       [ServiceNow]
+✓ Google Cybersecurity Professional Certificate          [Google]
+✓ Google Project Management Professional Certificate    [Google]
+✓ Google Cloud Computing Foundations                    [Google Cloud]
+✓ Microsoft Certified: Azure Fundamentals (AZ-900)      [Microsoft]
+✓ Certified Ethical Hacker (CEH)                         [EC-Council]
+✓ Certified Network Defender (CND)                      [EC-Council]
+✓ EC-Council Certified Security Specialist (ECSS)       [EC-Council]
+✓ Certified Secure Computer User v3 (CSCU)               [EC-Council]
 ```
 
 ---

@@ -50,7 +50,6 @@ const garima = {
                   "ServiceNow CIS — Data Foundations (CMDB & CSDM)",
                   "Microsoft Azure Fundamentals (AZ-900)",
                 ],
-  status:       "Open to Internships & Job Opportunities 🚀"
 }
 ```
 

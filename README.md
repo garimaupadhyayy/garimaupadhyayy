@@ -75,6 +75,40 @@ I'm a **final year B.Tech Computer Science** undergraduate specialising in **Cyb
 ![Information Security](https://img.shields.io/badge/Information_Security-2F4F4F?style=for-the-badge)
 ![VAPT](https://img.shields.io/badge/VAPT-8B0000?style=for-the-badge)
 
+### 📋 GRC & Privacy
+![ISO 27001](https://img.shields.io/badge/ISO_27001-003087?style=for-the-badge)
+![GDPR](https://img.shields.io/badge/GDPR-003087?style=for-the-badge)
+![DPDP Act 2023](https://img.shields.io/badge/DPDP_Act_2023-003087?style=for-the-badge)
+![Risk Assessment](https://img.shields.io/badge/Risk_Assessment-003087?style=for-the-badge)
+![Data Protection Risk Assessment](https://img.shields.io/badge/Data_Protection_Risk_Assessment-003087?style=for-the-badge)
+![Privacy Impact Assessment](https://img.shields.io/badge/Privacy_Impact_Assessment-003087?style=for-the-badge)
+![Privacy Readiness Assessment](https://img.shields.io/badge/Privacy_Readiness_Assessment-003087?style=for-the-badge)
+![Privacy Strategy](https://img.shields.io/badge/Privacy_Strategy-003087?style=for-the-badge)
+![Global Privacy Program Implementation](https://img.shields.io/badge/Global_Privacy_Program_Implementation-003087?style=for-the-badge)
+![Privacy Technology Implementation](https://img.shields.io/badge/Privacy_Technology_Implementation-003087?style=for-the-badge)
+![Consent Management](https://img.shields.io/badge/Consent_Management-003087?style=for-the-badge)
+![Individual Rights Management](https://img.shields.io/badge/Individual_Rights_Management-003087?style=for-the-badge)
+
+### 🗂️ Data Protection & Governance
+![Data Privacy](https://img.shields.io/badge/Data_Privacy-4B0082?style=for-the-badge)
+![Data Protection](https://img.shields.io/badge/Data_Protection-4B0082?style=for-the-badge)
+![Data Loss Prevention (DLP)](https://img.shields.io/badge/Data_Loss_Prevention_%28DLP%29-4B0082?style=for-the-badge)
+![Data Discovery](https://img.shields.io/badge/Data_Discovery-4B0082?style=for-the-badge)
+![Data Classification](https://img.shields.io/badge/Data_Classification-4B0082?style=for-the-badge)
+![Data Encryption](https://img.shields.io/badge/Data_Encryption-4B0082?style=for-the-badge)
+![Key & Lifecycle Management](https://img.shields.io/badge/Key_%26_Lifecycle_Management-4B0082?style=for-the-badge)
+![Digital Rights Management (DRM)](https://img.shields.io/badge/Digital_Rights_Management_%28DRM%29-4B0082?style=for-the-badge)
+![Cloud Security](https://img.shields.io/badge/Cloud_Security-4B0082?style=for-the-badge)
+![Cloud Data Protection](https://img.shields.io/badge/Cloud_Data_Protection-4B0082?style=for-the-badge)
+![CASB](https://img.shields.io/badge/CASB-4B0082?style=for-the-badge)
+![Security Service Edge (SSE)](https://img.shields.io/badge/Security_Service_Edge_%28SSE%29-4B0082?style=for-the-badge)
+![Data Access Governance](https://img.shields.io/badge/Data_Access_Governance-4B0082?style=for-the-badge)
+![Database Activity Monitoring (DAM)](https://img.shields.io/badge/Database_Activity_Monitoring_%28DAM%29-4B0082?style=for-the-badge)
+![Data Governance](https://img.shields.io/badge/Data_Governance-4B0082?style=for-the-badge)
+![Data Quality Management](https://img.shields.io/badge/Data_Quality_Management-4B0082?style=for-the-badge)
+![Metadata Management](https://img.shields.io/badge/Metadata_Management-4B0082?style=for-the-badge)
+![Master Data Management (MDM)](https://img.shields.io/badge/Master_Data_Management_%28MDM%29-4B0082?style=for-the-badge)
+
 ### 🌐 Networking
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Protocol_Suite-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
 ![OSI Model](https://img.shields.io/badge/OSI_Model-0078D4?style=for-the-badge)
@@ -123,12 +157,19 @@ I'm a **final year B.Tech Computer Science** undergraduate specialising in **Cyb
 ![Communication](https://img.shields.io/badge/Communication-2F4F4F?style=for-the-badge)
 ![Strategic Planning](https://img.shields.io/badge/Strategic_Planning-2F4F4F?style=for-the-badge)
 ![Public Speaking](https://img.shields.io/badge/Public_Speaking-2F4F4F?style=for-the-badge)
+![Stakeholder Management](https://img.shields.io/badge/Stakeholder_Management-2F4F4F?style=for-the-badge)
+![Client Relationship Management](https://img.shields.io/badge/Client_Relationship_Management-2F4F4F?style=for-the-badge)
+![Cross-functional Collaboration](https://img.shields.io/badge/Cross--functional_Collaboration-2F4F4F?style=for-the-badge)
+![Strategic Thinking](https://img.shields.io/badge/Strategic_Thinking-2F4F4F?style=for-the-badge)
+![Accountability](https://img.shields.io/badge/Accountability-2F4F4F?style=for-the-badge)
+![Adaptability](https://img.shields.io/badge/Adaptability-2F4F4F?style=for-the-badge)
+![Continuous Learning](https://img.shields.io/badge/Continuous_Learning-2F4F4F?style=for-the-badge)
 
 ---
 
 ## 🔐 Projects
 
-> **Fifteen builds. Each one solves a real security or systems problem.**
+> **Sixteen builds. Each one solves a real security or systems problem.**
 
 <table>
   <tr>
@@ -397,6 +438,23 @@ RiskWeave moves beyond binary allow/block fraud systems by treating every transa
 
 </td>
     <td width="50%" valign="top">
+
+### 👁️ Netrasaathi (नेत्रसाथी) — Voice-Assistive STEM Learning Platform
+> *Making diagrams and formulas something students can hear*
+
+An accessible, voice-first web platform for visually, hearing and physically impaired students. It turns diagrams, flowcharts, graphs, formulas and tables into spoken explanations with synchronized captions in multiple languages, and supports hands-free voice commands and full keyboard navigation. Sensitive details such as Aadhaar, PAN, phone numbers and email addresses are redacted with Microsoft Presidio before external AI processing. Q&A is grounded in the student's own notes with page citations, and out-of-scope questions are rejected.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-Vision-412991?style=flat-square&logo=openai&logoColor=white)
+![Presidio](https://img.shields.io/badge/Presidio-PII_Redaction-0078D4?style=flat-square)
+![Web Speech API](https://img.shields.io/badge/Web_Speech-API-7b2d8b?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-RBAC-orange?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-c026d3?style=for-the-badge)](https://netrasaathi-app.vercel.app/)
+[![View Project](https://img.shields.io/badge/🔗%20View%20Project-7b2d8b?style=for-the-badge)](https://github.com/garimaupadhyayy/Netrasaathi--AI-Study-Platform)
 
 </td>
   </tr>
